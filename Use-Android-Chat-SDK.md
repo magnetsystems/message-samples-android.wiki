@@ -1,5 +1,4 @@
-# Use the Chat SDK to add chat to your app in hours.
-## Installation
+# Installation
 1. Create a new project with Android Studio (or use a existing Android Studio Project)
 2. In the root of the project, run command 
 ```
@@ -35,9 +34,9 @@ git submodule add https://github.com/jimxj/mmxchatsdk.git
  
 ```
 
-## Integration with your App
+# Integration with your App
 
-### Initialization
+## Initialization
 In your Application subclass, init the Max and ChatSDK
 ```
 public class ChatSampleApplication extends MultiDexApplication {
@@ -55,7 +54,7 @@ public class ChatSampleApplication extends MultiDexApplication {
 
 ```
 
-### Enable incoming message after User Login
+## Enable incoming message after User Login
 ```
 User.login(email, password, remember, new ApiCallback<Boolean>() {
             @Override
@@ -72,25 +71,25 @@ User.login(email, password, remember, new ApiCallback<Boolean>() {
             }
         });
 ```
-## SDK components
-### ChatListActivity
+# SDK components
+## ChatListActivity
 This activity shows the list of chat current user.
 Click on one item will go to ChatActivity
 Click on the Floating Action Bar will go to ChooseUserActivity to start a new Chat
 
-### ChatActivity
+## ChatActivity
 This activity is the actual chat window where user sends and receives message with other user/users.
 Click on "Details" menu will go to 
 
-### ChooseUserActivity
+## ChooseUserActivity
 This activity shows the users in the app (be default) who you can choose to start a new chat or add to existing chat.
 
-### ChatDetailsActivity
+## ChatDetailsActivity
 This activity shows all the members in the chat.
 If current user is the creator of the chat, click on the "+" menu item will go to ChooseUserActivity to add more user(s) to the chat
 
-## Customization
-### Color
+# Customization
+## Color
 Following are the colors you can customize
 ```
     <color name="primary">#2196F3</color>
