@@ -50,6 +50,7 @@ public class ChatSampleApplication extends MultiDexApplication {
 ```
 
 ### Enable incoming message after User Login
+```
 User.login(email, password, remember, new ApiCallback<Boolean>() {
             @Override
             public void success(Boolean aBoolean) {
@@ -64,7 +65,7 @@ User.login(email, password, remember, new ApiCallback<Boolean>() {
                 Logger.error("login", apiError);
             }
         });
-
+```
 ## SDK components
 ### ChatListActivity
 This activity shows the list of chat current user.
