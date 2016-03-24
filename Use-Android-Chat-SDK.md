@@ -125,3 +125,6 @@ Following are the colors you can customize
 
     <color name="FABBackground">#00c0ff</color>
 ```
+## Theme
+The SDK has a theme MagnetChatSDKTheme, to customize it, you need to add 
+tools:replace="android:theme" in the application tag of application Manifest
