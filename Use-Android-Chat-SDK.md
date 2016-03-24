@@ -33,6 +33,18 @@ git submodule add https://github.com/jimxj/mmxchatsdk.git
     }
  
 ```
+5. Enable dataBinding in your app build.gradle
+```
+android {
+...
+
+  dataBinding {
+    enabled = true
+  }
+
+...
+}
+```
 
 # Integration with your App
 
